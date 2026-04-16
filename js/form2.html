@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pre-Wedding Booking Form</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    margin: 0;
+    padding: 20px;
+}
+
+.booking-form {
+    background: #fff;
+    padding: 30px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 420px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.booking-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #3f51b5;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: none;
+}
+
+.booking-form button {
+    width: 100%;
+    padding: 12px;
+    background: #3f51b5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.booking-form button:hover {
+    background: #303f9f;
+}
+</style>
+</head>
+
+<body>
+
+<div class="booking-form">
+    <h2>Pre-Wedding Booking Form</h2>
+
+    <form id="preWeddingForm" method="POST">
+
+        <input type="text" id="name" placeholder="Full Name">
+        <div class="error" id="nameError">Enter valid name</div>
+
+        <input type="tel" id="phone" placeholder="Phone Number">
+        <div class="error" id="phoneError">Enter valid phone number</div>
+
+        <input type="email" id="email" placeholder="Email">
+        <div class="error" id="emailError">Enter valid email</div>
+
+        <input type="date" id="date">
+        <div class="error" id="dateError">Select a date</div>
+
+        <!-- Location Dropdown -->
+        <select id="location">
+            <option value="">Select Pre-Wedding Location</option>
+            <option>Jaipur (Palaces & Forts)</option>
+            <option>Udaipur (Lake View)</option>
+            <option>Goa (Beach Shoot)</option>
+            <option>Manali (Mountains & Snow)</option>
+            <option>Shimla (Hills)</option>
+            <option>Rishikesh (Nature & River)</option>
+            <option>Agra (Taj Mahal)</option>
+            <option>Kerala (Backwaters)</option>
+            <option>Delhi (Heritage Locations)</option>
+        </select>
+        <div class="error" id="locationError">Select location</div>
+
+        <select id="package">
+            <option value="">Select Package</option>
+            <option>Basic Shoot</option>
+            <option>Premium Shoot</option>
+            <option>Luxury Cinematic Shoot</option>
+        </select>
+        <div class="error" id="packageError">Select package</div>
+
+        <textarea id="message" placeholder="Additional Requirements"></textarea>
+
+        <button>Book Pre-Wedding</button>
+    </form>
+</div>
+
+<script>
+document.getElementById("preWeddingForm").addEventListener("submit", function(e) {
+
+    let isValid = true;
+
+    let name = document.getElementById("name").value.trim();
+    if (name.length < 3) {
+        document.getElementById("nameError").style.display = "block";
+        isValid = false;
+    } else {
+        document.getElementById("nameError").style.display = "none";
+    }
+
+    let phone = document.getElementById("phone").value.trim();
+    let phonePattern = /^[6789][0-9]{9}$/;
+
+    if (!phonePattern.test(phone)) {
+        document.getElementById("phoneError").style.display = "block";
+        isValid = false;
+    } else {
+        document.getElementById("phoneError").style.display = "none";
+    }
+
+    let email = document.getElementById("email").value.trim();
+    let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+    if (!emailPattern.test(email)) {
+        document.getElementById("emailError").style.display = "block";
+        isValid = false;
+    } else {
+        document.getElementById("emailError").style.display = "none";
+    }
+
+    let date = document.getElementById("date").value;
+    if (date === "") {
+        document.getElementById("dateError").style.display = "block";
+        isValid = false;
+    } else {
+        document.getElementById("dateError").style.display = "none";
+    }
+
+    let location = document.getElementById("location").value;
+    if (location === "") {
+        document.getElementById("locationError").style.display = "block";
+        isValid = false;
+    } else {
+        document.getElementById("locationError").style.display = "none";
+    }
+
+    let pkg = document.getElementById("package").value;
+    if (pkg === "") {
+        document.getElementById("packageError").style.display = "block";
+        isValid = false;
+    } else {
+        document.getElementById("packageError").style.display = "none";
+    }
+
+    if (!isValid) {
+        e.preventDefault();
+    } else {
+        alert("Pre-Wedding Booking Successful 🎉");
+    }
+});
+</script>
+
+</body>
+</html>

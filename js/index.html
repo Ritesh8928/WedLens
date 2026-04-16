@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/CSS/style.css">
+
+    <title>Wedding Agency Website</title>
+</head>
+<body>
+    <header>
+        <a href="/" class="logo"><img src="/images/logo.png" alt="Wedding Agency"></a>
+        <a href="#" class="menu" onclick = "toggleMenu();">
+        <ion-icon class="open" name="menu-outline"></ion-icon>
+        <ion-icon class="close" name="close-outline"></ion-icon>
+        </a>
+        <ul class="nav">
+            <li>
+                <a class="nav-btn active" href="/" onclick="resetHeader"><ion-icon name="home-outline"></ion-icon></a>
+            </li>
+            <li>
+                <a class="nav-btn" href="#" data-target="about">about</a>
+            </li>
+            <li>
+                <a class="nav-btn" href="#" data-target="services">services</a>
+            </li>
+            <li>
+                <a class="nav-btn" href="#" data-target="portfolio">portfolio</a>
+            </li>
+            <li>
+                <a class="nav-btn" href="#" data-target="contact">contact</a>
+            </li>
+            <li>
+                <a class="nav-btn" href="#" data-target="book">book</a>
+            </li>
+        </ul>
+        <div class="search">
+            <input type="text" placeholder ="Search">
+            <ion-icon name="search-outline"></ion-icon>
+        </div>
+    </header>
+
+    <!-- Banner -->
+     <div class="banner container-fluid">
+        <div class="bg-slide slide-1 active">
+            <div class="content">
+                <h1>Wedding</h1>
+                <p>
+                    At WedLens, we believe every wedding is a beautiful story waiting to be told. Our team of passionate photographers and videographers specializes in capturing real emotions, candid moments, and unforgettable memories. From the smallest details to the grandest celebrations, we ensure every moment is preserved with creativity, elegance, and perfection.
+            </div>
+            <div class="circle bg">
+                <img src="/images/wd-2.jpg" alt=""/>
+                <div class="circle large">
+                    <img src="/images/wd-2.jpg" alt=""/> 
+                    <div class="circle small">
+                        <img src="/images/wd-2.jpg" alt=""/>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slide slide-2">
+            <div class="content">
+                <h1>Engagement</h1>
+                <p>
+                    Celebrate the beginning of forever with stunning engagement photography and cinematic videos. We capture every smile, every emotion, and every beautiful moment to tell your love story in the most authentic way.
+                </p>
+            </div>
+            <div class="circle bg">
+                <img src="/images/bgimage-2.jpg" alt=""/>
+                <div class="circle large">
+                    <img src="/images/bgimage-2.jpg" alt=""/>
+                    <div class="circle small">
+                        <img src="/images/bgimage-2.jpg" alt=""/>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slide slide-3">
+            <div class="content">
+                <h1>Pre-Wedding</h1>
+                <p>
+                   Your love story deserves to be captured before the big day arrives. Through our pre-wedding photography and films, we create dreamy, intimate moments that reflect your bond, your chemistry, and the magic you share.
+                </p>
+            </div>
+            <div class="circle bg">
+                <img src="/images/bgimage-3.jpg" alt=""/>
+                <div class="circle large">
+                    <img src="/images/bgimage-3.jpg" alt=""/>
+                    <div class="circle small">
+                        <img src="/images/bgimage-3.jpg" alt=""/>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <ul class="slide-loader">
+            <li><a class="slide-btn active" data-target="slide-1">1</a></li>
+            <li><a class="slide-btn" data-target="slide-2">2</a></li>
+            <li><a class="slide-btn" data-target="slide-3">3</a></li>
+        </ul>
+        <div class="share">
+            <p>share</p>
+            <a href="#"><ion-icon name="share-social-outline"></ion-icon></a>
+        </div>
+
+        <div class="lead">
+            <svg viewBox ="0 0 100 100" width="100" height="100">
+                <defs>
+                    <path
+                        id="circle"
+                        d="
+                        M 50, 50
+                        m -37, 0
+                        a 37, 37 0 1, 1 74, 0
+                        a 37, 37 0 1, 1 -74, 0"
+                        />
+                </defs>
+                <text font-size="17">
+                    <textPath xlink:href="#circle">
+                        Two souls, one heart, a beautiful journey begins.
+                    </textPath>
+                </text>
+            </svg>
+            <a href="#" class="move-down" onclick="initNavigation();">
+                <ion-icon name="chevron-down-outline"></ion-icon>
+            </a>
+        </div>
+
+     </div>
+
+     <!-- main start about section, services, portfolio contact and book -->
+    <main>
+        <section id="about" class="about">
+            <div class="container">
+                <div class="row">
+                    <h1> About Us</h1>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="img-box">
+                            <img src="/images/about-1.jpg" alt="" class="img-fluid"/>
+                            <img src="/images/about-3.jpg" alt="" class="corner-img"/>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="/images/bg-tree.png" alt="" class="section-bg-img"/>
+                        <h4>Love stories, beautifully captured.</h4>
+                        <p>
+                            At WedLens, we believe that every love story is a masterpiece waiting to be captured. With a deep passion for storytelling and an eye for timeless beauty, we specialize in preserving the emotions, elegance, and magic of your most cherished moments.
+                        </p>
+                        <p>
+                            From the first glance filled with excitement to the final farewell wrapped in emotions, we are there to capture it all — the laughter, the tears, and the unspoken connections. Our approach blends candid artistry with cinematic vision, creating photographs and films that feel as real and beautiful as the memories themselves.
+                        </p>
+                        <p>
+                            Driven by creativity, perfection, and heartfelt dedication, we don’t just capture moments — we craft stories that you will relive, cherish, and hold close to your heart forever.
+                        </p>
+
+                        <a href="" class="section-btn">Discover more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d1">
+            <a href="https://wa.me/8881412640 " target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+            </a>
+</div>
+        </section>   
+
+        <section id="services" class="services">
+            <div class="container">
+                <div class="row">
+                    <h1>Our Services</h1>
+                </div>
+                <div class="row d-flex justify-content-center align-items-center" >
+                    <div class="col-lg-4 d-flex justify-content-center align-items-center" >
+                        <div class="card">
+                            <div class="img-box">
+                                <img src="/images/pre-wedding/pre-wedding 6.jpg" alt=""/>
+                            </div>
+
+                            <div class="details">
+                                <h4>Wedding Plan</h4>
+                                 <p style="color: #0a0a0a;">Turning your special moments into lifelong memories</p>
+                                <ul>
+                                    <li>Full-Day Wedding Coverage</li>
+                                    <li>Multi-Camera Setup</li>
+                                    <li>Same-Day Edit & Highlights</li>
+                                    <li>Drone Aerial Shots</li>
+                                    <li>Outdoor & Indoor Photoshoots</li>
+                                    <li>Professional Lighting & Direction</li>
+                                </ul>
+                                <a href="#" class="section-btn">Discover more</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 d-flex justify-content-center align-items-center">
+                        <div class="card">
+                            <div class="img-box">
+                                <img src="/images/portfolio/wedding-1.jpg" alt=""/>
+                            </div>
+
+                            <div class="details">
+                                <h4>Pre-Wedding</h4>
+                                <p>We capture your love story before the big day</p>
+                                <ul class="service-list">
+                                    <li>Creative Couple Photoshoots (Candid & Posed)</li>
+                                    <li>Cinematic Pre-Wedding Videos</li>
+                                    <li>Destination Shoots (Beach, Mountains, Heritage)</li>
+                                    <li>Concept-Based Themes (Romantic, Royal, Vintage)</li>
+                                    <li>Professional Lighting & Direction</li>
+                                </ul>
+                                <a href="#" class="section-btn">Discover more</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 d-flex justify-content-center align-items-center">
+                        <div class="card">
+                            <div class="img-box">
+                                <img src="/images/Engagement/Engagement-5.jpg" alt=""/>
+                            </div>
+
+                            <div class="details">
+                                <h4>Engagement</h4>
+                                <p> Capture the beginning of your forever with beautiful moments
+                                </p>
+                                 <ul class="service-list">
+                                    <li>Ring Ceremony Coverage</li>
+                                    <li>Candid & Traditional Photography</li>
+                                    <li>Couple Portraits</li>
+                                    <li>Highlight Video Creation</li>
+                                    <li>Venue & Decoration Coverage</li>
+                                </ul>
+                                <a href="#" class="section-btn">Discover more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d1">
+            <a href="https://wa.me/8881412640 " target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</div>
+        </section>
+
+
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <div class="row">
+                    <h1>Our Portfolio</h1>
+                </div>
+                <ul id="portfolio-filters" class="d-flex justify-content-center">
+                    <li data-filter="*" class="filter-active">All</li>
+                    <li data-filter=".filter-wedding">Wedding</li>
+                    <li data-filter=".filter-pre-wedding">Pre-Wedding</li>
+                    <li data-filter=".filter-engagement">Engagement</li>
+                    <li data-filter=".filter-videos">videos</li>
+                </ul>
+
+                <div class="row portfolio-container">
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/portfolio/wedding-1.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Wedding Plan 1</h4>
+                            <p>Wedding Plan 1</p>
+                            <a
+                            href="/images/portfolio/wedding-1.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Wedding-Planning 1">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/portfolio/wedding-3.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Wedding Plan 3</h4>
+                            <p>Wedding Plan 3</p>
+                            <a
+                            href="/images/portfolio/wedding-3.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Wedding-Planning 3">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/portfolio/wedding-4.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Wedding Plan 4</h4>
+                            <p>Wedding Plan 4</p>
+                            <a
+                            href="/images/portfolio/wedding-4.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Wedding-Planning 4">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/portfolio/wedding-5.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Wedding Plan 5</h4>
+                            <p>Wedding Plan 5</p>
+                            <a
+                            href="/images/portfolio/wedding-5.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Wedding-Planning 5">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/portfolio/wedding-6.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Wedding Plan 6</h4>
+                            <p>Wedding Plan 6</p>
+                            <a
+                            href="/images/portfolio/wedding-6.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Wedding-Planning 6">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/portfolio/wedding-7.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Wedding Plan 7</h4>
+                            <p>Wedding Plan 7</p>
+                            <a
+                            href="/images/portfolio/wedding-7.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Wedding-Planning 7">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/portfolio/wedding-8.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Wedding Plan 8</h4>
+                            <p>Wedding Plan 8</p>
+                            <a
+                            href="/images/portfolio/wedding-8.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Wedding-Planning 8">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/portfolio/wedding-9.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Wedding Plan 9</h4>
+                            <p>Wedding Plan 9</p>
+                            <a
+                            href="/images/portfolio/wedding-9.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Wedding-Planning 9">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-engagement">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/Engagement/Engagement-1.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Ring-Ceremony 1</h4>
+                            <p>Ring-Ceremony 1</p>
+                            <a
+                            href="/images/Engagement/Engagement-1.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Ring-Ceremony 1">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-engagement">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/Engagement/Engagement-2.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Ring-Ceremony 2</h4>
+                            <p>Ring-Ceremony 2</p>
+                            <a
+                            href="/images/Engagement/Engagement-2.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Ring-Ceremony 2">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-engagement">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/Engagement/Engagement-3.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Ring-Ceremony 3</h4>
+                            <p>Ring-Ceremony 3</p>
+                            <a
+                            href="/images/Engagement/Engagement-3.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Ring-Ceremony 3">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-engagement">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/Engagement/Engagement-4.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Ring-Ceremony 4</h4>
+                            <p>Ring-Ceremony 4</p>
+                            <a
+                            href="/images/Engagement/Engagement-4.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Ring-Ceremony 4">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-engagement">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/Engagement/Engagement-5.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Ring-Ceremony 5</h4>
+                            <p>Ring-Ceremony 5</p>
+                            <a
+                            href="/images/Engagement/Engagement-5.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Ring-Ceremony 5">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-engagement">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/Engagement/Engagement-6.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Ring-Ceremony 6</h4>
+                            <p>Ring-Ceremony 6</p>
+                            <a
+                            href="/images/Engagement/Engagement-6.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Ring-Ceremony 6">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-engagement">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/Engagement/Engagement-7.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Ring-Ceremony 7</h4>
+                            <p>Ring-Ceremony 7</p>
+                            <a
+                            href="/images/Engagement/Engagement-7.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Ring-Ceremony 7">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-pre-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/pre-wedding/pre-wedding 1.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Pre-Wedding 1</h4>
+                            <p>Pre-Wedding 1</p>
+                            <a
+                            href="/images/pre-wedding/pre-wedding 1.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Pre-Wedding 1">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-pre-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/pre-wedding/pre-wedding 2.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Pre-Wedding 2</h4>
+                            <p>Pre-Wedding 2</p>
+                            <a
+                            href="/images/pre-wedding/pre-wedding 2.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Pre-Wedding 2">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-pre-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/pre-wedding/pre-wedding 3.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Pre-Wedding 3</h4>
+                            <p>Pre-Wedding 3</p>
+                            <a
+                            href="/images/pre-wedding/pre-wedding 3.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Pre-Wedding 3">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-pre-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/pre-wedding/pre-wedding 4.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Pre-Wedding 4</h4>
+                            <p>Pre-Wedding 4</p>
+                            <a
+                            href="/images/pre-wedding/pre-wedding 4.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Pre-Wedding 4">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-pre-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/pre-wedding/pre-wedding 5.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Pre-Wedding 5</h4>
+                            <p>Pre-Wedding 5</p>
+                            <a
+                            href="/images/pre-wedding/pre-wedding 5.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Pre-Wedding 5">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-pre-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/pre-wedding/pre-wedding 6.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Pre-Wedding 6</h4>
+                            <p>Pre-Wedding 6</p>
+                            <a
+                            href="/images/pre-wedding/pre-wedding 6.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Pre-Wedding 6">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                     <div class="col-lg-4 col-md-6 portfolio-item filter-pre-wedding">
+                        <div class="portfolio-img">
+                            <img class = "img-fluid" src="/images/pre-wedding/pre-wedding 7.jpg" alt=""/>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Pre-Wedding 7</h4>
+                            <p>Pre-Wedding 7</p>
+                            <a
+                            href="/images/pre-wedding/pre-wedding 7.jpg"
+                            data-gallery="portfolioGallery"
+                            class="portfolio-lightbox preview-link"
+                            title="Pre-Wedding 7">
+                            <ion-icon name="add-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 portfolio-item filter-videos">
+                        <div class="portfolio-img">
+                        <video class="img-fluid" controls muted preload="metadata">
+                            <source src="/images/wd-2.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <div class="portfolio-info">
+                        <h4>Wedding Highlight</h4>
+                        <p>Wedding Film</p> 
+                        <a
+                            href="/images/wd-2.mp4"
+                            class="portfolio-lightbox preview-link"
+                            data-gallery="portfolioGallery"
+                            title="Wedding Highlight Video">
+                            <ion-icon name="play-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item filter-videos">
+                        <div class="portfolio-img">
+                        <video class="img-fluid" controls muted preload="metadata">
+                            <source src="/images/wd-3.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <div class="portfolio-info">
+                        <h4>Wedding Highlight</h4>
+                        <p>Wedding Film</p>
+                        <a
+                            href="/images/wd-3.mp4"
+                            class="portfolio-lightbox preview-link"
+                            data-gallery="portfolioGallery"
+                            title="Wedding Highlight Video">
+                            <ion-icon name="play-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item filter-videos">
+                        <div class="portfolio-img">
+                        <video class="img-fluid" controls muted preload="metadata">
+                            <source src="/images/wd-4.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <div class="portfolio-info">
+                        <h4>Wedding Highlight</h4>
+                        <p>Wedding Film</p> 
+                        <a
+                            href="/images/wd-4.mp4"
+                            class="portfolio-lightbox preview-link"
+                            data-gallery="portfolioGallery"
+                            title="Wedding Highlight Video">
+                            <ion-icon name="play-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item filter-videos">
+                        <div class="portfolio-img">
+                        <video class="img-fluid" controls muted preload="metadata">
+                            <source src="/images/wd-5.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <div class="portfolio-info">
+                        <h4>Wedding Highlight</h4>
+                        <p>Wedding Film</p>
+                        <a
+                            href="/images/wd-5.mp4"
+                            class="portfolio-lightbox preview-link"
+                            data-gallery="portfolioGallery"
+                            title="Wedding Highlight Video">
+                            <ion-icon name="play-outline"></ion-icon>
+                        </a>
+                        <a href="#" class="details-link" title="More Details">
+                            <ion-icon name="link-outline"></ion-icon>
+                        </a>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+
+            <div class="d1">
+            <a href="https://wa.me/8881412640 " target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+            </a>
+</div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="row">
+                    <h1>Contact Us</h1>
+                </div>
+                <div class="container">
+        <div class="social-icons">
+            <a href="https://wa.me/918210708928 " target="_blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="https://www.facebook.com/ritesh.kumar.536380/" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com/ritesh_kumar_2003/" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.youtube.com/@RiteshKumar-lk9lb/" target="_blank">
+                <i class="fab fa-youtube"></i>
+            </a>
+    </div>
+
+                 <div>
+                    <iframe
+                        style="border: 0; width: 100%; height: 270px"
+                        src="https://www.google.com/maps?q=Noida+Institute+of+Engineering+and+Technology,+Knowledge+Park+II,+Greater+Noida,+Uttar+Pradesh+201306&output=embed"
+                        frameborder="0"
+                        allowfullscreen
+
+                    ></iframe>
+                 </div>
+                 <div class="row mt-5">
+                    <div class="col-lg-4">
+                        <div class="info">
+                            <div class="address">
+                                <ion-icon name="location-outline"></ion-icon>
+                                <h4>Location:</h4>
+                                <p>Street 123, Greater Noida, Uttar Pradesh </p>
+                                <div class="email">
+                                    <ion-icon name="mail-outline"></ion-icon>
+                                    <h4>Email:</h4>
+                                    <p>riteshk7762@email.com</p>
+                                </div>
+                                <div class="phone">
+                                    <ion-icon name="call-outline"></ion-icon>
+                                    <h4>Call:</h4>
+                                    <p>+91 1236547890, +91 7894561230</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8 mt-5 mt-lg-0">
+                       <form id="contactForm">
+                        <div class="row">
+                            <center><h1 class="mb-4 mt-4">Hey, You!</h1></center>
+
+                            <p>
+                                We’re so glad you’ve decided to get in touch with us. Fill out the contact form below,
+                                and we’ll be in touch with you in a jiffy. We look forward to being a part of your big day!
+                            </p>
+
+                            <div class="col-md-6 form-group">
+                                <input type="text" id="name" class="form-control" placeholder="Your Name">
+                                <small class="error" id="nameError"></small>
+                            </div>
+
+                            <div class="col-md-6 form-group mt-3 mt-md-0">
+                                <input type="email" id="email" class="form-control" placeholder="Your Email">
+                                <small class="error" id="emailError"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <input type="text" id="subject" class="form-control" placeholder="Subject">
+                            <small class="error" id="subjectError"></small>
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <textarea id="message" class="form-control" rows="5" placeholder="Message"></textarea>
+                            <small class="error" id="messageError"></small>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <button type="submit" class="section-btn">Send Message</button>
+                        </div>
+                    </form>
+                    </div>
+                 </div>
+                    
+
+                 </div>
+
+                 <div class="d1">
+                <a href="https://wa.me/8881412640 " target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                </a>
+</div>
+
+        </section>
+
+    <section id="book" class="book">
+        <form action="/js/form.html" method="POST">  
+            <div class="container">
+                <h4 class="section-title">Book Your Wedding</h4>
+                <div class="pricing-row">
+                    <div class="price-box">
+                        <h3>Basic Wedding</h3>
+                        <p class="price">₹1.2L-1.5L</p>
+                        <ul>
+                            <li>1 Day Coverage</li>
+                            <li>Traditional Photography</li>
+                            <li>150 Edited Photos</li>
+                        </ul>
+                        <button type="submit" class="book-btn">Book Now</button>
+
+                    </div>
+
+                    <div class="price-box featured">
+                        <h3>Premium Wedding</h3>
+                        <p class="price">₹2.0L-2.5L</p>
+                        <ul>
+                            <li>2 Days Coverage</li>
+                            <li>Candid + Traditional</li>
+                            <li>Drone Shots</li>
+                            <li>300 Edited Photos</li>
+                        </ul>
+                        <button type="submit" class="book-btn">Book Now</button>
+                    </div>
+
+                    <div class="price-box">
+                        <h3>Luxury Wedding</h3>
+                        <p class="price">₹3.0L-3.5L</p>
+                        <ul>
+                            <li>3 Days Coverage</li>
+                            <li>Cinematic Video</li>
+                            <li>Pre-Wedding Shoot</li>
+                            <li>Premium Album</li>
+                        </ul>
+                        <button type="submit" class="book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+            
+        </form> 
+
+    <br><br><div class="container">
+        <h4 class = "section-title">Book Your Engagement</h4>
+        <div class="pricing-row">
+            <div class="price-box">
+                <h3>Basic Engagement</h3>
+                <p class="price">₹10,000</p>
+                <ul>
+                    <li>Half Day Coverage</li>
+                    <li>Traditional Photography</li>
+                    <li>100 Edited Photos</li>
+                </ul>
+                <a href="/js/form3.html" class="book-btn">Book Now</a>
+
+            </div>
+
+            <div class="price-box featured">
+                <h3>Premium Engagement</h3>
+                <p class="price">₹20,000</p>
+                <ul>
+                    <li>Full Day Coverage</li>
+                    <li>Candid photography</li>
+                    <li>150 edited Photos</li>
+                </ul>
+                <a href = "/js/form3.html" class = "book-btn">Book Now</a>
+            </div>
+
+            <div class = "price-box">
+                <h3>Luxury Engagement</h3>
+                <p class="price">₹30,000</p>
+                <ul>
+                    <li>Full Day Coverage</li>
+                    <li>Cinematic Video</li>
+                    <li>150 edited Photos</li>
+                </ul>
+                <a href = "/js/form3.html" class = "book-btn">Book Now</a>
+            </div>
+    </div>
+
+    <br><br><div class="container">
+        <h4 class="section-title">Book Your Pre-Wedding</h4>
+
+
+        <div class="pricing-row">
+            <div class="price-box">
+                <h3>Basic Pre-Wedding</h3>
+                <p class="price">₹25,000</p>
+                <ul>
+                    <li>1 Location Shoot</li>
+                    <li>Traditional Photography</li>
+                    <li>150 Edited Photos</li>
+                </ul>
+                <a href="/js/form2.html" class="book-btn">Book Now</a>
+            </div>
+
+            <div class="price-box featured">
+                <h3>Premium Pre-Wedding</h3>
+                <p class="price">₹40,000</p>
+                <ul>
+                    <li>2 Location Shoot</li>
+                    <li>Candid Photography</li>
+                    <li>Drone Shots</li>
+                    <li>250 Edited Photos</li>
+                </ul>
+                <a href="/js/form2.html" class="book-btn">Book Now</a>
+            </div>
+
+            <div class="price-box">
+                <h3>Luxury Pre-Wedding</h3>
+                <p class="price">₹60,000</p>
+                <ul>
+                    <li>Multiple locations</li>
+                    <li>Cinematic Video</li>
+                    <li>Drone + Candid</li>
+                    <li>300+ Edited Photos </li>
+                </ul>
+                <a href = "/js/form2.html" class = "book-btn">Book Now</a>
+            </div>
+         </div>
+    
+    <div class="d1">
+    <a href="https://wa.me/8881412640 " target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</div>
+</section>
+<div class="d1">
+    <a href="https://wa.me/8210708928 " target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</div>
+
+    </main>
+      
+    <!-- javaScript Vendors -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <!-- customised javaScrip -->
+    <script src="/js/isotope.js"></script>
+    <script src="/js/glightbox.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
